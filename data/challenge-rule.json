@@ -1,0 +1,13 @@
+{
+ "gw": 18,
+ "recipe": {
+  "actions": [
+   {
+    "stat": "big_chances_created",
+    "per": 6
+   }
+  ],
+  "thresholds": []
+ },
+ "savedAt": "2026-12-28T11:34:26.116Z"
+}
